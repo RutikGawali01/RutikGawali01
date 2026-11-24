@@ -1,8 +1,9 @@
 # Rutik Gawali
 
+### $ whoami
+
 ```bash
-$ whoami
-Backend Engineer | AI Application Developer
+  Backend Engineer | AI Application Developer
 ```
 
 I enjoy building scalable backend systems and intelligent AI applications.
