@@ -3,43 +3,44 @@
 ### $ whoami
 
 ```bash
-  Backend Engineer | AI Application Developer
+Backend-focused Software Engineer | AI Application Developer
 ```
 
-I enjoy building scalable backend systems and intelligent AI applications.
+I enjoy building real-world applications, developing backend services, and solving engineering problems.
 
-Interested in understanding how things work under the hood — from backend architecture and system design to LLMs and distributed systems.
+Interested in building scalable products, working across the stack, and exploring AI-powered applications.
 
 ### $ tech_stack
 
 ```text
-Languages       : Java, JavaScript
-Backend         : Spring Boot, Spring Security, Node.js, Express.js
-AI Engineering  : Spring AI, RAG, MCP, LLM Applications
+Languages       : Java, JavaScript, SQL
+Backend         : Node.js, Express.js, Spring Boot, REST APIs
 Frontend        : React.js
-Database        : MongoDB
-Tools           : Docker, Git
-Core            : DSA, System Design, Backend Engineering
+Database        : PostgreSQL, MongoDB, Redis
+Tools           : Git, GitHub, Docker
+AI Engineering  : Spring AI, RAG, LLM Integration
+Core            : DSA, OOP, System Design
 ```
 
 ### $ interests
 
-- Building scalable and reliable backend systems.
-- Exploring AI applications, RAG pipelines, and LLM integration.
-- Understanding system architecture and high-scale engineering.
-- Strengthening problem-solving and DSA skills.
+- Building full-stack applications and backend services.
+- Designing REST APIs and database-driven systems.
+- Solving real-world engineering problems.
+- Exploring AI integration in software applications.
 
 ### $ current_focus
 
 ```bash
+> Full Stack Development
 > Backend Engineering
 > AI-powered Applications
-> System Design & Scalability
+> Problem Solving & DSA
 ```
 
 ### $ connect
 
-[LinkedIn](www.linkedin.com/in/rutik-gawali-35094a32a) • [Email](mailto:rutikgawali100@gmail.com) • [Leetcode](https://leetcode.com/u/rutik_01/)
+[LinkedIn](https://www.linkedin.com/in/rutik-gawali-35094a32a) • [Email](mailto:rutikgawali100@gmail.com) • [LeetCode](https://leetcode.com/u/rutik_01/)
 
 ```bash
 $ echo "Always building. Always learning."
